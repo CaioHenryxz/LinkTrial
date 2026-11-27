@@ -1,6 +1,6 @@
-# LinkTrial — MVP local
+# LinkTrial — encaminhamento para estudos clínicos
 
-Plataforma demonstrativa de descoberta, pré-triagem, revisão médica e acompanhamento de encaminhamentos. Somente pacientes fictícios.
+Protótipo desenvolvido em equipe no MIT Hacking Medicine. Plataforma demonstrativa de descoberta, pré-triagem, revisão médica e acompanhamento de encaminhamentos. Somente pacientes fictícios.
 
 ## Executar
 
